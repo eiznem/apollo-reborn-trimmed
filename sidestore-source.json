@@ -13,11 +13,11 @@
       "tintColor": "ff4500",
       "versions": [
         {
-          "version": "4.1.0",
-          "date": "2026-11-14T03:22:21Z",
+          "version": "4.2.0",
+          "date": "2026-12-04T21:05:49Z",
           "localizedDescription": "GLASS build retaining only Open in Apollo for Safari and the share sheet.",
-          "downloadURL": "https://github.com/eiznem/apollo-reborn-trimmed/releases/download/trimmed-v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-SAFARI-SHARE.ipa",
-          "size": 119455439
+          "downloadURL": "https://github.com/eiznem/apollo-reborn-trimmed/releases/download/trimmed-v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-SAFARI-SHARE.ipa",
+          "size": 125054371
         }
       ]
     }
